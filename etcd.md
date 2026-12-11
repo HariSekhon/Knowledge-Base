@@ -1,5 +1,7 @@
 # Etcd
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=etcd.md&label=Last%20Updated&color=green)
+
 Distributed coordination service, configuration key=value store.
 
 The `Etcd` name means `/etc` distributed.

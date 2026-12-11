@@ -1,5 +1,7 @@
 # Travis CI
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travis.md&label=Last%20Updated&color=green)
+
 One of the original hosted CI/CD systems.
 
 <!-- INDEX_START -->

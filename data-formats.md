@@ -1,5 +1,7 @@
 # Data Formats
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=data-formats.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Avro](#avro)

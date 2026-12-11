@@ -1,5 +1,7 @@
 # Bulgaria
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/bulgaria.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Summary](#summary)

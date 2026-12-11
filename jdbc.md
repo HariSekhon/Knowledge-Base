@@ -1,5 +1,7 @@
 # JDBC - Java DataBase Connect
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=jdbc.md&label=Last%20Updated&color=green)
+
 Java driver standard to connect to databases.
 
 Frequently used with RDBMS databases such as MySQL and PostgreSQL.

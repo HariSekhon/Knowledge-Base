@@ -1,5 +1,7 @@
 # Hashicorp Vault
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=vault.md&label=Last%20Updated&color=green)
+
 <https://developer.hashicorp.com/vault>
 
 The leading open source secrets manager.

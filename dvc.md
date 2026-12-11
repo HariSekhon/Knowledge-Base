@@ -1,5 +1,7 @@
 # DVC - Data Version Control
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=dvc.md&label=Last%20Updated&color=green)
+
 <https://dvc.org/>
 
 Git for data science projects.

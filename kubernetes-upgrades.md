@@ -1,5 +1,7 @@
 # Kubernetes Upgrades
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=kubernetes-upgrades.md&label=Last%20Updated&color=green)
+
 Before you upgrade a Kubernetes cluster, you must ensure you won't break any existing apps running on it.
 
 <!-- INDEX_START -->

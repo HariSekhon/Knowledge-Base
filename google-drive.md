@@ -1,5 +1,7 @@
 # Google Drive
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=google-drive.md&label=Last%20Updated&color=green)
+
 ## Fix Non-Syncing / Location Change
 
 Fix Google Drive on macOS not syncing or having switched to the wrong location

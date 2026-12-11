@@ -1,5 +1,7 @@
 # Celery
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=celery.md&label=Last%20Updated&color=green)
+
 <https://docs.celeryq.dev/en/stable/index.html>
 
 <!-- INDEX_START -->

@@ -1,5 +1,7 @@
 # Serbia
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/serbia.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Summary](#summary)

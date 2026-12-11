@@ -1,5 +1,7 @@
 # TCollector
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=tcollector.md&label=Last%20Updated&color=green)
+
 [:octocat: OpenTSDB/tcollector](https://github.com/OpenTSDB/tcollector)
 
 Client-side metrics collector for OpenTSDB.

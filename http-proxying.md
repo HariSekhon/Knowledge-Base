@@ -1,5 +1,7 @@
 # HTTP Proxying
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=http-proxying.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Client Apps Using Proxies](#client-apps-using-proxies)

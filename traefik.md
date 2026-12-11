@@ -1,5 +1,7 @@
 # Traefik
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=traefik.md&label=Last%20Updated&color=green)
+
 Open-source reverse proxy / load balancer designed specifically for dynamic, cloud-native environments.
 
 Well-suited for microservices and containerized architectures such as [Kubernetes](kubernetes.md).

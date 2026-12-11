@@ -1,5 +1,7 @@
 # Tableau
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=tableau.md&label=Last%20Updated&color=green)
+
 Tableau is a widely used visualization tool.
 
 <https://www.tableau.com/>

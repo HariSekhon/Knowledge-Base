@@ -1,5 +1,7 @@
 # HAProxy
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=haproxy.md&label=Last%20Updated&color=green)
+
 <https://docs.haproxy.org/>
 
 Open source software Load Balancer.

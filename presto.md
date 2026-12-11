@@ -1,5 +1,7 @@
 # Presto
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=presto.md&label=Last%20Updated&color=green)
+
 Presto SQL by Facebook
 
 backed by Teradata from mid 2015

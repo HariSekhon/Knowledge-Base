@@ -1,5 +1,7 @@
 # Keycloak
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=keycloak.md&label=Last%20Updated&color=green)
+
 <https://www.keycloak.org/documentation>
 
 <https://www.keycloak.org/docs/latest/server_admin/index.html>

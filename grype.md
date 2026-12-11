@@ -1,5 +1,7 @@
 # Grype
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=grype.md&label=Last%20Updated&color=green)
+
 [:octocat: anchore/grype](https://github.com/anchore/grype)
 
 Security scanning CLI tool for vulnerabilities, leaked secrets and misconfigurations.

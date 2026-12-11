@@ -1,5 +1,7 @@
 # GCP - Google Cloud Platform
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=gcp.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [DevOps Bash tools for GCP, GKE, GCE etc](#devops-bash-tools-for-gcp-gke-gce-etc)

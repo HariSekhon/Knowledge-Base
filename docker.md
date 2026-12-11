@@ -1,5 +1,7 @@
 # Docker
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=docker.md&label=Last%20Updated&color=green)
+
 <https://www.docker.com/>
 
 Lightweight application containers containing app + all dependencies.

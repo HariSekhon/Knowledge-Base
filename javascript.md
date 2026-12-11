@@ -1,5 +1,7 @@
 # JavaScript
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=javascript.md&label=Last%20Updated&color=green)
+
 It's nothing to do with Java.
 
 <!-- INDEX_START -->

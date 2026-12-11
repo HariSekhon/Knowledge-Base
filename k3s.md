@@ -1,5 +1,7 @@
 # K3s
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=k3s.md&label=Last%20Updated&color=green)
+
 <https://k3s.io/>
 
 <!-- INDEX_START -->

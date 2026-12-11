@@ -1,5 +1,7 @@
 # Informatica
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=informatica.md&label=Last%20Updated&color=green)
+
 Informatica is a data integration UI tool.
 
 Modern Informatica UI is cloud hosted SaaS solution called IICS - Informatica Intelligent Cloud Services.

@@ -1,5 +1,7 @@
 # Debian
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=debian.md&label=Last%20Updated&color=green)
+
 <https://www.debian.org/>
 
 The legendary, mature widely used stable Linux distribution with the best most reliable tenure.

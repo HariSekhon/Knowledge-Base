@@ -1,5 +1,7 @@
 # Coder
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=coder.md&label=Last%20Updated&color=green)
+
 <https://coder.com/>
 
 Self-hosted enterprise Dev environments.

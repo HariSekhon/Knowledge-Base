@@ -1,5 +1,7 @@
 # Haiti
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/haiti.md&label=Last%20Updated&color=green)
+
 ## Summary
 
 Haiti was apparently at one time the richest colony in the Caribbean before being handed over to the local Africans.

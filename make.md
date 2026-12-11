@@ -1,5 +1,7 @@
 # Make
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=make.md&label=Last%20Updated&color=green)
+
 The classic build system used by C programmers which is now commonly used by unix sysadmins in Git repos because it's such a short command.
 
 It's hard to find a shorter easier build command than running:

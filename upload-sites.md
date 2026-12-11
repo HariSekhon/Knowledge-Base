@@ -1,5 +1,7 @@
 # File Upload & Code Pastebin sites
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=upload-sites.md&label=Last%20Updated&color=green)
+
 Shortlist of the best sites to upload files, images, or paste code snippets to share with others for debugging.
 
 More useful than huge lists since you only need a few of the best sites to work with.

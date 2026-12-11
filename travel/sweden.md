@@ -1,5 +1,7 @@
 # Sweden
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/sweden.md&label=Last%20Updated&color=green)
+
 Ferry from Tallinn in Estonia to Sweden and then another ferry down to Gdanks, Poland, is a way out if your license gets suspended for speeding in Latvia.
 
 Police pulled me over coming off the ferry from Tallinn, Estonia,

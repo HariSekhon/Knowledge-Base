@@ -1,5 +1,7 @@
 # Video
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=video.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Best Video Players](#best-video-players)

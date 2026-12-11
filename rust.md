@@ -1,5 +1,7 @@
 # Rust
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=rust.md&label=Last%20Updated&color=green)
+
 <https://www.rust-lang.org/>
 
 Safe, fast, portable.

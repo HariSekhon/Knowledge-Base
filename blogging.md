@@ -1,5 +1,7 @@
 # Blogging
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=blogging.md&label=Last%20Updated&color=green)
+
 Blogging is such a Web 2.0 cliche, see this classic video:
 
 [![Richter Scales Video](https://img.youtube.com/vi/I6IQ_FOCE6I/0.jpg)](https://www.youtube.com/watch?v=I6IQ_FOCE6I)

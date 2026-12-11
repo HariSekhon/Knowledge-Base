@@ -1,5 +1,7 @@
 # Bitcoin
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=bitcoin.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Why Bitcoin?](#why-bitcoin)

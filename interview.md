@@ -1,5 +1,7 @@
 # Interview Materials
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=interview.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Reading Materials](#reading-materials)

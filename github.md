@@ -1,5 +1,7 @@
 # GitHub
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=github.md&label=Last%20Updated&color=green)
+
 NOT PORTED YET
 
 <!-- INDEX_START -->

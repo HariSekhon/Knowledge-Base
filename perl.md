@@ -1,5 +1,7 @@
 # Perl
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=perl.md&label=Last%20Updated&color=green)
+
 Perl is a legend of programming languages.
 
 Easily one of the fastest easiest most powerful imperative scripting languages, and legendary

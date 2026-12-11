@@ -1,5 +1,7 @@
 # Solr
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=solr.md&label=Last%20Updated&color=green)
+
 [Solr](https://solr.apache.org/) is the classic open-source search system. Perhaps too classic (old).
 
 [Latest Documentation](https://solr.apache.org/guide/solr/latest/)

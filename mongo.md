@@ -1,5 +1,7 @@
 # MongoDB
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=mongo.md&label=Last%20Updated&color=green)
+
 TOOD: not sure where all the MongoDB notes went from all the MongoDB courses circa 2013.
 
 <!-- INDEX_START -->

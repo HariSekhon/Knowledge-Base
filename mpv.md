@@ -1,5 +1,7 @@
 # MPV
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=mpv.md&label=Last%20Updated&color=green)
+
 <https://mpv.io/>
 
 [:octocat: mpv-player/mpv](https://github.com/mpv-player/mpv)

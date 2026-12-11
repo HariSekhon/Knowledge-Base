@@ -1,5 +1,7 @@
 # VPNs - Virtual Private Networks
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=vpn.md&label=Last%20Updated&color=green)
+
 Encrypt traffic between 2 locations.
 
 <!-- INDEX_START -->

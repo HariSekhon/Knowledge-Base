@@ -1,5 +1,7 @@
 # Slovenia
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/slovenia.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Taxis in Slovenia](#taxis-in-slovenia)

@@ -1,5 +1,7 @@
 # GNU Screen
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=screen.md&label=Last%20Updated&color=green)
+
 The classic terminal multiplexer.
 
 <!-- INDEX_START -->

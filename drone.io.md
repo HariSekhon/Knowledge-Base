@@ -1,5 +1,7 @@
 # Drone.io
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=drone.io.md&label=Last%20Updated&color=green)
+
 <https://www.drone.io/>
 
 <!-- INDEX_START -->

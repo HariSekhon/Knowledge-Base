@@ -1,5 +1,7 @@
 # DHCP
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=dhcp.md&label=Last%20Updated&color=green)
+
 Dynamic Host Configuration Protocol - broadcasts for an IP address on the local LAN network at layer 2 using Mac addresses.
 
 A DHCP server receives this and responds with an IP address from its preconfigured pool of IP addresses.

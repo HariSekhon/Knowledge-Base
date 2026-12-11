@@ -1,5 +1,7 @@
 # GitHub Actions
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=github-actions.md&label=Last%20Updated&color=green)
+
 TL;DR - use GitHub Actions for general CI/CD since you should be using [GitHub](github.md) anyway -
 use [Jenkins](jenkins.md) for self-hosted or more powerful / flexible / extensive CI/CD.
 

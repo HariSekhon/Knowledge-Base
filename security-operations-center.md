@@ -1,5 +1,7 @@
 # SOC - Security Operations Center
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=security-operations-center.md&label=Last%20Updated&color=green)
+
 Technologies used for security posture overview across your infrastructure.
 
 <!-- INDEX_START -->

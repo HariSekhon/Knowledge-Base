@@ -1,5 +1,7 @@
 # direnv - `.envrc`
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=direnv.md&label=Last%20Updated&color=green)
+
 [direnv](https://direnv.net/) reads `.envrc` files and auto-loads useful environment variables upon switching directories
 that allow you to quickly switch between AWS profiles, EKS clusters, Terraform & Terragrunt versions or any number of
 other software versions or profiles.

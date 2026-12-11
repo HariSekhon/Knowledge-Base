@@ -1,5 +1,7 @@
 # Trivy
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=trivy.md&label=Last%20Updated&color=green)
+
 [:octocat: aquasecurity/trivy](https://github.com/aquasecurity/trivy)
 
 Security scanning CLI tool for vulnerabilities, leaked secrets and misconfigurations.

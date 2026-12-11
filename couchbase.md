@@ -1,5 +1,7 @@
 # Couchbase
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=couchbase.md&label=Last%20Updated&color=green)
+
 See also [Memcached](memcached.md) doc.
 
 <!-- INDEX_START -->

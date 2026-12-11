@@ -1,5 +1,7 @@
 # Honduras
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/honduras.md&label=Last%20Updated&color=green)
+
 ## Summary
 
 Skipped due to visa bureaucracy - they don't just have visa-on-arrival like a normal country due in retaliation to a

@@ -1,5 +1,7 @@
 # Pre-Commit
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=pre-commit.md&label=Last%20Updated&color=green)
+
 Run simple sanity checks and linting before allowing to Git commit.
 
 Also used in [CI/CD](cicd.md) workflows.

@@ -1,5 +1,7 @@
 # Gradle
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=gradle.md&label=Last%20Updated&color=green)
+
 <https://gradle.org/>
 
 Newer JVM build system written in Groovy with a nicer build configuration file `build.gradle`.

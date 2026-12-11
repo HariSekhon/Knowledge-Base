@@ -1,5 +1,7 @@
 # Maven
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=maven.md&label=Last%20Updated&color=green)
+
 <https://maven.apache.org/>
 
 The standard classic Java build tool.

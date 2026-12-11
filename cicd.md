@@ -1,5 +1,7 @@
 # CI/CD - Continuous Integration / Continuous Delivery
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=cicd.md&label=Last%20Updated&color=green)
+
 Continually tests, builds your code packages and deploys them.
 
 **TL;DR use GitHub Actions for fully hosted and Jenkins for self-hosted, more flexibility or advanced use cases.**

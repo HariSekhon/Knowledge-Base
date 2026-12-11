@@ -1,5 +1,7 @@
 # System Design
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=system-design.md&label=Last%20Updated&color=green)
+
 A complex mix of coding and systems engineering skills.
 
 This is what you need to build or work at Big Tech companies.

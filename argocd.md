@@ -1,5 +1,7 @@
 # ArgoCD
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=argocd.md&label=Last%20Updated&color=green)
+
 <https://argo-cd.readthedocs.io/en/stable/>
 
 Declarative GitOps Continuous Delivery of applications on Kubernetes.

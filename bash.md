@@ -1,5 +1,7 @@
 # Bash - Shell & Scripting
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=bash.md&label=Last%20Updated&color=green)
+
 This is the standard modern shell. You should always script in Bash for portability.
 
 It's a rare exception where you'd need to script in the original Bourne shell

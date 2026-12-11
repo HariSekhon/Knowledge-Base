@@ -1,5 +1,7 @@
 # Syslog-Ng
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=syslog-ng.md&label=Last%20Updated&color=green)
+
 [syslog-ng.com](https://www.syslog-ng.com/products/open-source-log-management/)
 
 [:octocat: syslog-ng/syslog-ng](https://github.com/syslog-ng/syslog-ng)

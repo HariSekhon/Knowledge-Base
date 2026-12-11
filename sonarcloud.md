@@ -1,5 +1,7 @@
 # SonarCloud
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=sonarcloud.md&label=Last%20Updated&color=green)
+
 Cloud hosted version of [SonarQube](sonarqube.md).
 
 <!-- INDEX_START -->

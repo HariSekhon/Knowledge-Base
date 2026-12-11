@@ -1,5 +1,7 @@
 # TamperMonkey
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=tampermonkey.md&label=Last%20Updated&color=green)
+
 Browser extension to modify the behaviour of web pages using scripts.
 
 <!-- INDEX_START -->

@@ -1,5 +1,7 @@
 # Microservices
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=microservices.md&label=Last%20Updated&color=green)
+
 **TODO finish and refine this page**
 
 Run small services that do one thing well.

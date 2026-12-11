@@ -1,5 +1,7 @@
 # Apache Drill
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=drill.md&label=Last%20Updated&color=green)
+
 <https://drill.apache.org/>
 
 Open source distributed MPP columnar in-memory database that runs SQL-on-Hadoop or files.

@@ -1,5 +1,7 @@
 # RKE - Rancher Kubernetes Engine
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=rke2.md&label=Last%20Updated&color=green)
+
 This is a locally installable Kubernetes distribution bundling [k3s](k3s.md) and other components.
 
 <https://docs.rke2.io/>

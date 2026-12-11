@@ -1,5 +1,7 @@
 # T.I.C.K. platform
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=tick.md&label=Last%20Updated&color=green)
+
 Telegraf . InfluxDB . Chronograf . Kapacitor.
 
 | Component               | Description                                                                |

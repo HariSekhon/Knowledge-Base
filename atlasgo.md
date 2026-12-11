@@ -1,5 +1,7 @@
 # AtlasGo
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=atlasgo.md&label=Last%20Updated&color=green)
+
 [:octocat: ariga/atlas](https://github.com/ariga/atlas)
 
 Terraform for Database Schemas.

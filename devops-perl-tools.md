@@ -1,5 +1,7 @@
 # DevOps-Perl-tools
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=devops-perl-tools.md&label=Last%20Updated&color=green)
+
 [HariSekhon/DevOps-Perl-tools](https://github.com/HariSekhon/DevOps-Perl-tools)
 
 <!-- INDEX_START -->

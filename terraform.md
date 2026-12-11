@@ -1,5 +1,7 @@
 # Terraform
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=terraform.md&label=Last%20Updated&color=green)
+
 Infrastructure-as-Code using HCL manifests to define cloud resources.
 
 Idempotent, queries cloud APIs,

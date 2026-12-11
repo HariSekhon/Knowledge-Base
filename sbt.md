@@ -1,5 +1,7 @@
 # SBT
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=sbt.md&label=Last%20Updated&color=green)
+
 Simple Build Tool / Scala Build Tool
 
 <https://www.scala-sbt.org/>

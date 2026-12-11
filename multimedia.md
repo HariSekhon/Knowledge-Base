@@ -1,5 +1,7 @@
 # MultiMedia
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=multimedia.md&label=Last%20Updated&color=green)
+
 Media file analysis, editing, transcoding and conversions.
 
 <!-- INDEX_START -->

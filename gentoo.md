@@ -1,5 +1,7 @@
 # Gentoo
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=gentoo.md&label=Last%20Updated&color=green)
+
 Compiles packages from source using Portage package manager.
 
 If you tune the compilation settings and have the patience to wait for it, this creates the most elite systems,

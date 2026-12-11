@@ -1,5 +1,7 @@
 # Nicaragua
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/nicaragua.md&label=Last%20Updated&color=green)
+
 Skipped due to lack of attractions and awkward flights down to Panama and then back up, so it didn't work well in terms
 of timings and flight costs.
 

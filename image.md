@@ -1,5 +1,7 @@
 # Image
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=image.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Open an image file from the command line](#open-an-image-file-from-the-command-line)

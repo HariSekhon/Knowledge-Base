@@ -1,5 +1,7 @@
 # Container Scanning
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=container-scanning.md&label=Last%20Updated&color=green)
+
 Scan for known CVEs from online databases.
 
 See also the [AMI Scanning](ami-scanning.md) page.

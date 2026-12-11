@@ -1,5 +1,7 @@
 # Memes
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=memes.md&label=Last%20Updated&color=green)
+
 Websites related to making memes.
 
 Hope you're enjoying the memes throughout this knowledge base!

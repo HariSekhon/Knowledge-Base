@@ -1,5 +1,7 @@
 # Morocco
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/morocco.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Taxis in Morocco](#taxis-in-morocco)

@@ -1,5 +1,7 @@
 # Oracle
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=oracle.md&label=Last%20Updated&color=green)
+
 <https://www.oracle.com/>
 
 Widely used classic enterprise RDBMS databases with good performance, durability and PL/SQL advanced SQL.

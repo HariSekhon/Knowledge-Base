@@ -1,5 +1,7 @@
 # Ruby
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ruby.md&label=Last%20Updated&color=green)
+
 <https://www.ruby-lang.org/en/>
 
 Dynamically typed open-source programming language known for its simplicity, flexibility, and focus on developer

@@ -1,5 +1,7 @@
 # Docker Compose
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=docker-compose.md&label=Last%20Updated&color=green)
+
 Uses a `docker-compose.yml` config file to launch docker containers and settings.
 
 <!-- INDEX_START -->

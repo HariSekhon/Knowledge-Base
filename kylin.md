@@ -1,5 +1,7 @@
 # Kylin
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=kylin.md&label=Last%20Updated&color=green)
+
 OLAP Cube engine from eBay (Apache incubator), combines HBase for low latency and Hive for mid latency
 
 <!-- INDEX_START -->

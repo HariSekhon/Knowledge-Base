@@ -1,5 +1,7 @@
 # Alpine
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=alpine.md&label=Last%20Updated&color=green)
+
 <https://wiki.alpinelinux.org>
 
 Minimal Linux distribution used mainly to create small Docker images.

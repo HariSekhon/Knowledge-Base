@@ -1,5 +1,7 @@
 # Distributed SQL
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=distributed-sql.md&label=Last%20Updated&color=green)
+
 SQL based databases that scale horizontally.
 
 <!-- INDEX_START -->

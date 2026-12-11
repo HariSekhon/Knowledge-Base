@@ -1,5 +1,7 @@
 # Automation
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=automation.md&label=Last%20Updated&color=green)
+
 ## Low Code Tools
 
 - [Retool](https://retool.com/)

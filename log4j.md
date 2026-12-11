@@ -1,5 +1,7 @@
 # Log4j
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=log4j.md&label=Last%20Updated&color=green)
+
 Classic logging library for Java
 
 <!-- INDEX_START -->

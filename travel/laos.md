@@ -1,5 +1,7 @@
 # Laos
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/laos.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Immigration Charge and Full Passport Page Required](#immigration-charge-and-full-passport-page-required)

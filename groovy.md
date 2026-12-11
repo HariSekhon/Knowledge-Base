@@ -1,5 +1,7 @@
 # Groovy
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=groovy.md&label=Last%20Updated&color=green)
+
 Groovy is awesome.
 
 Groovy is a language based on Java with much greater ease of use as well as interactive REPL and scripting.

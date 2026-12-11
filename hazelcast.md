@@ -1,5 +1,7 @@
 # HazelCast
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=hazelcast.md&label=Last%20Updated&color=green)
+
 <https://hazelcast.com/products>
 
 <!-- INDEX_START -->

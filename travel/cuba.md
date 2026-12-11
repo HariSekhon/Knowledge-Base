@@ -1,5 +1,7 @@
 # Cuba
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/cuba.md&label=Last%20Updated&color=green)
+
 ## Summary
 
 I cancelled my plans to visit Cuba in 2026 due to infrastructure, issues with fuel, flights and visiting Cuba causes you

@@ -1,5 +1,7 @@
 # AI - Artificial Intelligence
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ai.md&label=Last%20Updated&color=green)
+
 These are _"Narrow AI"_ - specialized for specific tasks only.
 
 AGI - _"Artificial General Intelligence"_ - mirroring everything humans can do - is not real yet.

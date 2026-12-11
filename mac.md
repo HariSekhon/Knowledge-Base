@@ -1,5 +1,7 @@
 # Mac
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=mac.md&label=Last%20Updated&color=green)
+
 The best laptop money can buy:
 
 <https://www.apple.com/uk/macbook-pro/>

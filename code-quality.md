@@ -1,5 +1,7 @@
 # Code Quality & Code Coverage
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=code-quality.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Code Quality](#code-quality)

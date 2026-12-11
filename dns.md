@@ -1,5 +1,7 @@
 # DNS - Domain Name System
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=dns.md&label=Last%20Updated&color=green)
+
 Resolves hostnames and fully qualified domain names (FQDNs) to IP addresses.
 
 <!-- INDEX_START -->

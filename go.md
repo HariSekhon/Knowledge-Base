@@ -1,5 +1,7 @@
 # Golang
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=go.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Instantiate New Golang Project](#instantiate-new-golang-project)

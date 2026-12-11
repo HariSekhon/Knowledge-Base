@@ -1,5 +1,7 @@
 # Fluentd
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=fluentd.md&label=Last%20Updated&color=green)
+
 Log streaming agent by Treasure Data.
 
 <!-- INDEX_START -->

@@ -1,5 +1,7 @@
 # Latvia
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/latvia.md&label=Last%20Updated&color=green)
+
 The sour cabbage soup in a bread bowl is the local speciality.
 
 See the Travel page's [Do Not Speed](../travel.md#do-not-speed) section.

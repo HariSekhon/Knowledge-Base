@@ -1,5 +1,7 @@
 # Prometheus
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=prometheus.md&label=Last%20Updated&color=green)
+
 <https://prometheus.io/docs>
 
 Open source metrics monitoring and alerting framework.

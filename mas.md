@@ -1,5 +1,7 @@
 # Mas
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=mas.md&label=Last%20Updated&color=green)
+
 [:octocat: mas-cli/mas](https://github.com/mas-cli/mas)
 
 <!-- INDEX_START -->

@@ -1,5 +1,7 @@
 # Apache Parquet
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=parquet.md&label=Last%20Updated&color=green)
+
 Popular columnar data storage format, widely used in Big Data and Analytics.
 
 <!-- INDEX_START -->

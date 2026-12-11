@@ -1,5 +1,7 @@
 # Azure DevOps
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=azure-devops.md&label=Last%20Updated&color=green)
+
 Suite of DevOps related tools including repository management, [CI/CD](cicd.md) using a yaml config file etc.
 
 <!-- INDEX_START -->

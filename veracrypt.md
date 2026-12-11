@@ -1,5 +1,7 @@
 # Veracrypt
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=veracrypt.md&label=Last%20Updated&color=green)
+
 <https://veracrypt.io>
 
 Cross-platform disk and file encryption, based on [TrueCrypt](https://www.truecrypt.org/).

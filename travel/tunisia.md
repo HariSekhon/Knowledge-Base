@@ -1,5 +1,7 @@
 # Tunisia
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/tunisia.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Tunis-Carthage Airport](#tunis-carthage-airport)

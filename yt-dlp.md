@@ -1,5 +1,7 @@
 # YouTube Downloader
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=yt-dlp.md&label=Last%20Updated&color=green)
+
 [:octocat: yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
 <!-- INDEX_START -->

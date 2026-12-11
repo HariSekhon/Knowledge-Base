@@ -1,5 +1,7 @@
 # Czechia / Czech Republic
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/czechia.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Driving in Czechia](#driving-in-czechia)

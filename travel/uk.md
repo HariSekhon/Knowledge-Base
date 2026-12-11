@@ -1,5 +1,7 @@
 # United Kingdom
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/uk.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Best Areas in the UK](#best-areas-in-the-uk)

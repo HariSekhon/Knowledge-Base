@@ -1,5 +1,7 @@
 # Snowflake
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=snowflake.md&label=Last%20Updated&color=green)
+
 - Snowflake Private Marketplace - allows users in different parts of an organization to share data with each other privately without it leaving Snowflake
 
 See Also: [HariSekhon/SQL-scripts](https://github.com/HariSekhon/SQL-scripts)

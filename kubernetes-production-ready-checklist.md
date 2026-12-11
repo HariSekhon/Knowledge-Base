@@ -1,5 +1,7 @@
 # Kubernetes Production Ready Checklist
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=kubernetes-production-ready-checklist.md&label=Last%20Updated&color=green)
+
 Roughly stack racked by importance and ease of implementation.
 
 You can work your way down this list linearly for maximum return on investment for however much time you have.

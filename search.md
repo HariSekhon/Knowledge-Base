@@ -1,5 +1,7 @@
 # Search
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=search.md&label=Last%20Updated&color=green)
+
 Query and retrieval of JSON / XML documents with granular filtering on multiple field indexed data.
 
 <!-- INDEX_START -->

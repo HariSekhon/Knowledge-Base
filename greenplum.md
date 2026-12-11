@@ -1,5 +1,7 @@
 # Greenplum
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=greenplum.md&label=Last%20Updated&color=green)
+
 EMC spin off Pivotal for Greenplum + GemFire (in-memory caching system)
 
 <!-- INDEX_START -->

@@ -1,5 +1,7 @@
 # CloudBeaver
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=cloudbeaver.md&label=Last%20Updated&color=green)
+
 [:octocat: dbeaver/cloudbeaver](https://github.com/dbeaver/cloudbeaver)
 
 Database Web UI Manager

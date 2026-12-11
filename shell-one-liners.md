@@ -1,5 +1,7 @@
 # Shell One Liners
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=shell-one-liners.md&label=Last%20Updated&color=green)
+
 Because who doesn't love shell tricks.
 
 For far more serious tricks see the [DevOps-Bash-tools](devops-bash-tools.md) repo.

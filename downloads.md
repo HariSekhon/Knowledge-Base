@@ -1,5 +1,7 @@
 # Download Tools
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=downloads.md&label=Last%20Updated&color=green)
+
 ## GUI
 
 - [Free Download Manager](https://www.freedownloadmanager.org/)

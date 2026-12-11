@@ -1,5 +1,7 @@
 # SSH
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ssh.md&label=Last%20Updated&color=green)
+
 Secure SHell - remote command line login to systems with network encryption,
 using passwords and / or SSH public + private asymmetric key cryptography.
 

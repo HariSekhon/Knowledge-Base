@@ -1,5 +1,7 @@
 # Keeper
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=keeper.md&label=Last%20Updated&color=green)
+
 <https://www.keepersecurity.com/>
 
 SaaS Secrets Vault.

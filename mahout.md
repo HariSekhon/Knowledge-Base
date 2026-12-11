@@ -1,5 +1,7 @@
 # Mahout
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=mahout.md&label=Last%20Updated&color=green)
+
 Open source library of Machine Learning algorithms.
 
 Mahout is Hindi for Elephant Driver ie. it drives Hadoop, for which the elephant is the mascot.

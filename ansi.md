@@ -1,5 +1,7 @@
 # ANSI Terminal Codes
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ansi.md&label=Last%20Updated&color=green)
+
 Useful Terminal Escape sequences that I use in [Bash](bash.md) scripts (can be used in any programming language really):
 
 You might see functions like this in my [DevOps-Bash-tools](devop-bash-tools.md) repo:

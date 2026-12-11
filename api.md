@@ -1,5 +1,7 @@
 # APIs
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=api.md&label=Last%20Updated&color=green)
+
 Application Programming Interfaces.
 
 <!-- INDEX_START -->

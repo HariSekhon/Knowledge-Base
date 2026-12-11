@@ -1,5 +1,7 @@
 # Secret Managers
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=secret-managers.md&label=Last%20Updated&color=green)
+
 Personal password managers offer a great convenience to use different passwords everywhere to limit
 exposure risks when one site or another inevitably gets hacked (see <https://haveibeenpwned.com/>).
 

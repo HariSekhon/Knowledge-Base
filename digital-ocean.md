@@ -1,5 +1,7 @@
 # Digital Ocean
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=digital-ocean.md&label=Last%20Updated&color=green)
+
 <https://www.digitalocean.com/>
 
 Smaller simpler cloud provider used by developers for personal projects.

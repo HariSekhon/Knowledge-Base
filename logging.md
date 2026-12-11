@@ -1,5 +1,7 @@
 # Logging
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=logging.md&label=Last%20Updated&color=green)
+
 Logging is crucial to being able to monitor, debug and analyze incidents.
 
 Syslog is the standard unix system logging format,

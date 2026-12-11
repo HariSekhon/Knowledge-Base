@@ -1,5 +1,7 @@
 # Sqoop - SQL-to-Hadoop
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=sqoop.md&label=Last%20Updated&color=green)
+
 Imports / Exports data tables between SQL DBs and Hadoop.
 
 <!-- INDEX_START -->

@@ -1,5 +1,7 @@
 # Kiali
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=kiali.md&label=Last%20Updated&color=green)
+
 <https://kiali.io/>
 
 Management UI for [Istio](istio.md).

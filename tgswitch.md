@@ -1,5 +1,7 @@
 # tgswitch
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=tgswitch.md&label=Last%20Updated&color=green)
+
 [:octocat: warrensbox/tgswitch](https://github.com/warrensbox/tgswitch)
 
 Installs multiple versions of Terragrunt to `~/.terragrunt.versions` and allows fast switching between them similar

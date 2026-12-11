@@ -1,5 +1,7 @@
 # MinIO
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=minio.md&label=Last%20Updated&color=green)
+
 S3 open source server software.
 
 Useful for testing S3 code.

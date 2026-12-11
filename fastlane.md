@@ -1,5 +1,7 @@
 # Fastlane - Mobile Builds
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=fastlane.md&label=Last%20Updated&color=green)
+
 <https://fastlane.tools/>
 
 Open source mobile build automation tool for iOS and Android.

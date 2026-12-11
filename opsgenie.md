@@ -1,5 +1,7 @@
 # OpsGenie
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=opsgenie.md&label=Last%20Updated&color=green)
+
 <https://support.atlassian.com/opsgenie/docs/welcome-to-opsgenie/>
 
 Centralizing alerting, on-call escalation and incident management SaaS tool by [Atlassian](atlassian.md).

@@ -1,5 +1,7 @@
 # HashiCorp Packer
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=packer.md&label=Last%20Updated&color=green)
+
 <https://www.packer.io/>
 
 Packer is a tool for automating building virtual machines templates such as importable `.ova` files.

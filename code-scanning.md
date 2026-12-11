@@ -1,5 +1,7 @@
 # Code Scanning
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=code-scanning.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Checkov & Bridgecrew Cloud](#checkov--bridgecrew-cloud)

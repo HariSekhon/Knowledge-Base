@@ -1,5 +1,7 @@
 # Open Source Applications
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=open-source.md&label=Last%20Updated&color=green)
+
 [Black Duck](https://openhub.net) - open source software tracking and governance
 
 <!-- INDEX_START -->

@@ -1,5 +1,7 @@
 # Markdown
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=markdown.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [GitHub `README.md`](#github-readmemd)

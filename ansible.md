@@ -1,5 +1,7 @@
 # Ansible
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ansible.md&label=Last%20Updated&color=green)
+
 [Official Documentation](https://docs.ansible.com/ansible/latest/getting_started/index.html)
 
 Ansible is a popular imperative configuration management framework written in Python.

@@ -1,5 +1,7 @@
 # Mobile CI/CD
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=cicd-mobile.md&label=Last%20Updated&color=green)
+
 Mobile-Focused CI/CD is optimized for mobile app-specific tasks like code signing, provisioning profiles, and handling
 Xcode/Gradle builds.
 

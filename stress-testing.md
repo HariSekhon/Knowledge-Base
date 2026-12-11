@@ -1,5 +1,7 @@
 # Stress Testing
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=stress-testing.md&label=Last%20Updated&color=green)
+
 Stress testing is taking a system to its limit to see how it behaves, how it deteriorates and what the maximum functional capacity is.
 
 Loading testing aka soak testing is sustained loading the system, rather than testing the limits.

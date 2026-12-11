@@ -1,5 +1,7 @@
 # OpenTSDB
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=opentsdb.md&label=Last%20Updated&color=green)
+
 [:octocat: OpenTSDB/OpenTSDB](https://github.com/OpenTSDB/OpenTSDB)
 
 Open Source Time Series Database by StumbleUpon.

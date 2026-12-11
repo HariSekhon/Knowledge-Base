@@ -1,5 +1,7 @@
 # Clair
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=clair.md&label=Last%20Updated&color=green)
+
 [:octocat: coreos/clair](https://github.com/coreos/clair)
 
 <https://clairproject.org/>

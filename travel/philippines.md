@@ -1,5 +1,7 @@
 # Philippines
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/philippines.md&label=Last%20Updated&color=green)
+
 It's been too long since I've been to remember any particular restaurants,
 but the restaurants I went to catered to mainly rich foreigners and were often empty.
 

@@ -1,5 +1,7 @@
 # DevOps-Python-tools
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=devops-python-tools.md&label=Last%20Updated&color=green)
+
 [HariSekhon/DevOps-Python-tools](https://github.com/HariSekhon/DevOps-Python-tools)
 
 <!-- INDEX_START -->

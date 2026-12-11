@@ -1,5 +1,7 @@
 # Ubuntu
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ubuntu.md&label=Last%20Updated&color=green)
+
 <https://ubuntu.com/>
 
 The most widely used Linux distribution for cloud installations, derived from the battle tested stable long term

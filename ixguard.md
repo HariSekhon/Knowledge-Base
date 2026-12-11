@@ -1,5 +1,7 @@
 # iXGuard
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ixguard.md&label=Last%20Updated&color=green)
+
 <https://www.guardsquare.com/ixguard>
 
 Proprietary mobile iOS code obfuscation tool to make it difficult to disassemble your `.ipa`.

@@ -1,5 +1,7 @@
 # Singapore
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/singapore.md&label=Last%20Updated&color=green)
+
 This city state is one of the most developed places in Asia and one of the most expensive cities in the world.
 
 This is another former British colony, like UAE, that has retained English speaking and UK 3-pin (type "G") plugs.

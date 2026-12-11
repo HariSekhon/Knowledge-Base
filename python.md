@@ -1,5 +1,7 @@
 # Python
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=python.md&label=Last%20Updated&color=green)
+
 NOT FULLY PORTED YET.
 
 Python is a popular and easy to use general purpose programming language that is heavily used in Data Analytics and

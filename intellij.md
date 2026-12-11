@@ -1,5 +1,7 @@
 # IntelliJ IDEA
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=intellij.md&label=Last%20Updated&color=green)
+
 <https://www.jetbrains.com/idea/>
 
 The best IDE ever for coding in my opinion.

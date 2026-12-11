@@ -1,5 +1,7 @@
 # FTP
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ftp.md&label=Last%20Updated&color=green)
+
 An old protocol for file transfers.
 
 You shouldn't use this normally, except some companies may use it for anonymous uploads for vendor support cases,

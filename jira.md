@@ -1,5 +1,7 @@
 # Jira
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=jira.md&label=Last%20Updated&color=green)
+
 Jira tickets are widely used in enterprises to track work and plan sprints using standard Agile methodology.
 
 <!-- INDEX_START -->

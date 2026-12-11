@@ -1,5 +1,7 @@
 # Spotify
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=spotify.md&label=Last%20Updated&color=green)
+
 <https://spotify.com/>
 
 <!-- INDEX_START -->

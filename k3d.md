@@ -1,5 +1,7 @@
 # K3d
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=k3d.md&label=Last%20Updated&color=green)
+
 <https://k3d.io/>
 
 Wrapper CLI that runs [K3s](k3s.md) in Docker (this is also a workaround for k3s not being available on Mac arm64 yet).

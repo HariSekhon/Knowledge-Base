@@ -1,5 +1,7 @@
 # Sudo
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=sudo.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Elevate to a Root Shell](#elevate-to-a-root-shell)

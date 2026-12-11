@@ -1,5 +1,7 @@
 # Documentation
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=documentation.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [The Importance of Documentation](#the-importance-of-documentation)

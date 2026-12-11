@@ -1,5 +1,7 @@
 # Cert Manager
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=cert-manager.md&label=Last%20Updated&color=green)
+
 [:octocat: jetstack/cert-manager](https://github.com/jetstack/cert-manager)
 
 Automatic SSL certificates generated for your Kubernetes ingresses.

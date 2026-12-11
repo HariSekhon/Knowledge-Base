@@ -1,5 +1,7 @@
 # Artifact Registries
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=artifact-registries.md&label=Last%20Updated&color=green)
+
 Use for storing code packages built in [CI/CD](cicd.md) systems for deployments.
 
 In recent years also used for Docker images.

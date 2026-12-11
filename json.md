@@ -1,5 +1,7 @@
 # JSON
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=json.md&label=Last%20Updated&color=green)
+
 JavaScript Object Notation.
 
 For JSON basics, read [Wikipedia](https://en.wikipedia.org/wiki/JSON).

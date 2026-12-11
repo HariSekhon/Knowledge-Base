@@ -1,5 +1,7 @@
 # Denmark
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/denmark.md&label=Last%20Updated&color=green)
+
 ## Copenhagen
 
 I worked out here for 4 months in 2017, but I returned to the UK early

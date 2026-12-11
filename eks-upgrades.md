@@ -1,5 +1,7 @@
 # EKS Cluster Upgrade
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=eks-upgrades.md&label=Last%20Updated&color=green)
+
 [EKS UserGuid - Update Cluster](https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html)
 
 [EKS Best Practices - Cluster Upgrades](https://docs.aws.amazon.com/eks/latest/best-practices/cluster-upgrades.html)

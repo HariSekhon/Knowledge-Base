@@ -1,5 +1,7 @@
 # Kustomize
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=kustomize.md&label=Last%20Updated&color=green)
+
 [Kustomize](https://kustomize.io/) is the standard build tool for Kubernetes manifest aggregation and patching.
 
 <!-- INDEX_START -->

@@ -1,5 +1,7 @@
 # Medium
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=medium.md&label=Last%20Updated&color=green)
+
 Medium is a popular blogging platform.
 
 This is widely used by tech authors.

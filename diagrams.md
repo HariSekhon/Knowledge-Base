@@ -1,5 +1,7 @@
 # Diagrams
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=diagrams.md&label=Last%20Updated&color=green)
+
 Diagrams are key for top architects and engineers.
 
 > The ability to create meaningful diagrams is the pinnacle of communication skills as an engineer

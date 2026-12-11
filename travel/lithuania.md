@@ -1,5 +1,7 @@
 # Lithuania
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/lithuania.md&label=Last%20Updated&color=green)
+
 Lithuania is noticeably poorer than Poland.
 
 There is a common Georgian restaurant chain called Chačapuri which is well worth a visit for their traditional soup.

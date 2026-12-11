@@ -1,5 +1,7 @@
 # Tmux
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=tmux.md&label=Last%20Updated&color=green)
+
 Modern terminal multiplexer, newer alternative to [GNU Screen](screen.md).
 
 <!-- INDEX_START -->

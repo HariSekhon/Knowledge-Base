@@ -1,5 +1,7 @@
 # Kind - Kubernetes in Docker
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=kind.md&label=Last%20Updated&color=green)
+
 <https://kind.sigs.k8s.io/>
 
 Useful for CI/CD testing.

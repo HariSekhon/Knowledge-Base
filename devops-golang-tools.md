@@ -1,5 +1,7 @@
 # DevOps-Golang-tools
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=devops-golang-tools.md&label=Last%20Updated&color=green)
+
 [HariSekhon/DevOps-Golang-tools](https://github.com/HariSekhon/DevOps-Golang-tools)
 
 <!-- INDEX_START -->

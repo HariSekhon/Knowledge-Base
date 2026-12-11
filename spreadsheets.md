@@ -1,5 +1,7 @@
 # Spreadsheets
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=spreadsheets.md&label=Last%20Updated&color=green)
+
 Excel and Google Sheets tips.
 
 <!-- INDEX_START -->

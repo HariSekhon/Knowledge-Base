@@ -1,5 +1,7 @@
 # Encryption
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=encryption.md&label=Last%20Updated&color=green)
+
 The process of changing a file or data stream to be unreadable by someone with the passphrase or key.
 
 <!-- INDEX_START -->

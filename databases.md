@@ -1,5 +1,7 @@
 # SQL Databases
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=databases.md&label=Last%20Updated&color=green)
+
 These are mostly [SQL](sql.md) databases of various forms,
 usually [RDBMS](README.md#databases--rdbms) or
 [MPP](README.md#mpp-databases), but some without referential integrity or ACID compliance.

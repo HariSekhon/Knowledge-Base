@@ -1,5 +1,7 @@
 # CDN - Content Delivery Network
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=cdn.md&label=Last%20Updated&color=green)
+
 Caching of web HTTP(S) static files to speed up websites.
 
 Modern CDNs add security features like DDoS protection and edge-computing capabilities.

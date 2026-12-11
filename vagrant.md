@@ -1,5 +1,7 @@
 # Vagrant
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=vagrant.md&label=Last%20Updated&color=green)
+
 <https://www.vagrantup.com/>
 
 Written in Ruby with a declarative `Vagrantfile` to declare the VMs, their settings, networking and provisioning scripts for automation of the VM contents.

@@ -1,5 +1,7 @@
 # Keepalived
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=keepalived.md&label=Last%20Updated&color=green)
+
 VRRP IP failover daemon.
 
 <!-- INDEX_START -->

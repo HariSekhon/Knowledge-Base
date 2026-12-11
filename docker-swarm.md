@@ -1,5 +1,7 @@
 # Docker Swarm
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=docker-swarm.md&label=Last%20Updated&color=green)
+
 TL;DR just use [Kubernetes](kubernetes.md) instead - it's the winning open source standard.
 
 <https://docs.docker.com/engine/swarm/>

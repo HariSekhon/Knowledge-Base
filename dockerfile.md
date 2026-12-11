@@ -1,5 +1,7 @@
 # Dockerfile
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=dockerfile.md&label=Last%20Updated&color=green)
+
 NOT PORTED YET
 
 The build file for a docker image.

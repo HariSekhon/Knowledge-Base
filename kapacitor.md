@@ -1,5 +1,7 @@
 # Kapacitor
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=kapacitor.md&label=Last%20Updated&color=green)
+
 Stream processing + alerting engine for TICK stack.
 
 <!-- INDEX_START -->

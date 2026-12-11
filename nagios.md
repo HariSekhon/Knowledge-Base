@@ -1,5 +1,7 @@
 # Nagios Plugins
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=nagios.md&label=Last%20Updated&color=green)
+
 This is the gold standard for extensible monitoring.
 
 It provides a simple framework convention that many monitoring systems can use.

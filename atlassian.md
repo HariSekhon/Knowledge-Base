@@ -1,5 +1,7 @@
 # Atlassian
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=atlassian.md&label=Last%20Updated&color=green)
+
 <https://www.atlassian.com/>
 
 Atlassian is a proprietary software company that makes high quality easy to use developer tooling that are widely used

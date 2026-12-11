@@ -1,5 +1,7 @@
 # ZooKeeper
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=zookeeper.md&label=Last%20Updated&color=green)
+
 Coordination and distributed locking service.
 
 Small metadata, watches and locks.

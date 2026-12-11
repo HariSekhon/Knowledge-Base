@@ -1,5 +1,7 @@
 # CodeClimate
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=codeclimate.md&label=Last%20Updated&color=green)
+
 <https://codeclimate.com/>
 
 <!-- INDEX_START -->

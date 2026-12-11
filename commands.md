@@ -1,5 +1,7 @@
 # Advanced & Third Party Commands
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=commands.md&label=Last%20Updated&color=green)
+
 More commands to supplement [Bash / Shell Scripting](bash.md).
 
 <!-- INDEX_START -->

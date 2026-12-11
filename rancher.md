@@ -1,5 +1,7 @@
 # Rancher
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=rancher.md&label=Last%20Updated&color=green)
+
 Rancher is a dashboard UI for managing Kubernetes clusters.
 
 You can manage both on-premise clusters, eg. installed with [RKE2](rke2.md) kubernetes distribution,

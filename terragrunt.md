@@ -1,5 +1,7 @@
 # Terragrunt
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=terragrunt.md&label=Last%20Updated&color=green)
+
 <https://terragrunt.gruntwork.io/>
 
 Thin CLI wrapper around [Terraform](terraform.md) which adds lots of sourcing and templating capabilities.

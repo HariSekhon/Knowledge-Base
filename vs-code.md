@@ -1,5 +1,7 @@
 # VS Code
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=vs-code.md&label=Last%20Updated&color=green)
+
 Visual Studio Code is a popular free IDE from Microsoft.
 
 <!-- INDEX_START -->

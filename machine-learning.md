@@ -1,5 +1,7 @@
 # Machine Learning
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=machine-learning.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Diagram](#diagram)

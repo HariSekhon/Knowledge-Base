@@ -1,5 +1,7 @@
 # Helm vs Kustomize
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=helm-vs-kustomize.md&label=Last%20Updated&color=green)
+
 [Helm](helm.md) is better for publishing Kubernetes configuration for official apps.
 
 [Kustomize](kustomize.md) is better for internal team managed apps, or for wrapping / extending / patching Helm

@@ -1,5 +1,7 @@
 # North Macedonia
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/north-macedonia.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Driving in North Macedonia](#driving-in-north-macedonia)

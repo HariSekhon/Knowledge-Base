@@ -1,5 +1,7 @@
 # Apache Camel
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=camel.md&label=Last%20Updated&color=green)
+
 <https://camel.apache.org/>
 
 Open source integration framework written in Java.

@@ -1,5 +1,7 @@
 # Binaries Debugging
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=binaries-debugging.md&label=Last%20Updated&color=green)
+
 Tools for examining and working with compiled binaries.
 
 <!-- INDEX_START -->

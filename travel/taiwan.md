@@ -1,5 +1,7 @@
 # Taiwan
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/taiwan.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Taxis in Taiwan](#taxis-in-taiwan)

@@ -1,5 +1,7 @@
 # AMI Scanning
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=ami-scanning.md&label=Last%20Updated&color=green)
+
 Scan for known [CVEs](https://www.cve.org/about/overview) vulnerabilities from the online CVE database,
 as well as misconfigurations and deviations from best practices.
 

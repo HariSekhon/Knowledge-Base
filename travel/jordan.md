@@ -1,5 +1,7 @@
 # Jordan
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/jordan.md&label=Last%20Updated&color=green)
+
 <!-- INDEX_START -->
 
 - [Jordan Visa & Jordan Pass](#jordan-visa--jordan-pass)

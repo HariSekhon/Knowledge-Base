@@ -1,5 +1,7 @@
 # Bitbucket
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=bitbucket.md&label=Last%20Updated&color=green)
+
 A legacy Git repo hosting provider with the worst [CI/CD](cicd.md) of the major 4 Git hosting providers.
 
 <!-- INDEX_START -->

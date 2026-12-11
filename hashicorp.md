@@ -1,5 +1,7 @@
 # HashiCorp
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=hashicorp.md&label=Last%20Updated&color=green)
+
 - [Terraform](terraform.md) - cross cloud orchestration
 - [Vault](vault.md) - stores passwords/tokens/certs/keys - handles leaving, revocation, rolling, auditing,
   dynamic secrets and cert rotation

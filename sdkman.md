@@ -1,5 +1,7 @@
 # SDKman
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=sdkman.md&label=Last%20Updated&color=green)
+
 SDK Manager installs and manages multiple versions of JDKs.
 
 Originally it was just for JDK languages and their main build systems,

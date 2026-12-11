@@ -1,5 +1,7 @@
 # Estonia
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=travel/estonia.md&label=Last%20Updated&color=green)
+
 The best of the three Baltic countries IMO, with prettier women and just generally feels slightly more developed.
 
 ## Tallinn

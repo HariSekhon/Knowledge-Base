@@ -1,5 +1,7 @@
 # AWS - Amazon Web Services
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=aws.md&label=Last%20Updated&color=green)
+
 NOT PORTED YET
 
 <!-- INDEX_START -->

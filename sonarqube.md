@@ -1,5 +1,7 @@
 # SonarQube
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=sonarqube.md&label=Last%20Updated&color=green)
+
 Leading open source code quality tool.
 
 <https://www.sonarsource.com/open-source-editions/sonarqube-community-edition/>

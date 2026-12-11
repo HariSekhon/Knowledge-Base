@@ -1,5 +1,7 @@
 # Portworx - Kubernetes Storage
 
+![Last Updated](https://img.shields.io/github/last-commit/HariSekhon/Knowledge-Base?path=portworx.md&label=Last%20Updated&color=green)
+
 - Portworx Enterprise - clustered software defined storage (SDS) for [Kubernetes](kubernetes.md) persistent volumes
   - Freemium 5 node version
 - Portworx Data Services - SaaS control plane to administer multiple Kubernetes clusters using Portworx Enterprise
