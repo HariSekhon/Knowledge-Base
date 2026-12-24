@@ -183,6 +183,8 @@ Buying large amounts of Bitcoin is better done Over The Counter (OTC) if > $100k
 
 <https://bitnodes.io/> - see how many bitcoin core nodes are running worldwide and where
 
+<https://crawly.watch/> - see how many Bitcoin nodes are reachable worldwide, where they are and which software they run, Tor and I2P included
+
 ## Buy Giftcards Using Bitcoin
 
 <https://www.bitrefill.com/ae/en/>
